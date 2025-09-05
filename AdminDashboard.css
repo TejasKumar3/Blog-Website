@@ -1,0 +1,59 @@
+.admin-dashboard .admin-actions {
+  margin-bottom: 20px;
+  display: flex;
+  gap: 10px;
+  background-color: #1706d2;
+}
+
+.post-management-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+ /* background-color: #9b992a;  */
+}
+
+.post-management-item {
+  display: inline-flex;
+  gap: 20px;
+  align-items: flex-start;
+  background-color: #09e8dd;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+
+.post-management-image {
+  width: 250px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 4px;
+  background-color: rgb(255, 255, 255);
+}
+
+.post-management-details {
+  flex-grow: 1;
+}
+
+.post-management-details h3 {
+  margin-top: 0;
+}
+
+.post-management-actions {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+.btn-delete {
+  /* background-image: none; */
+  /* background-color: #ff4d4f; */
+  /* color: white; */
+  border: none;
+  /* overflow: none; */
+}
+
+.btn-edit {
+  background-image: none;
+  /* background-color: var(--primary-color); */
+  background-color: green;
+}

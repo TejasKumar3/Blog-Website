@@ -1,0 +1,47 @@
+.home-page h1 {
+  text-align: center;
+  margin-bottom: 10px;
+  background-color: #0bedbc;
+}
+
+.home-page {
+  margin-bottom: 10px;
+  background-color: #cd6dd0;
+}
+
+.post-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* Two columns per row */
+  gap: 30px; /* Space between posts */
+  justify-content: center; /* Center the grid horizontally */
+  padding: 20px;
+  background-color: #267d83;
+}
+
+.post-preview-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Center content horizontally */
+  justify-content: center; /* Center content vertically */
+  text-align: center; /* Center text */
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+
+.post-preview-image {
+  width: 100%; /* Fill the card width */
+  height: 250px; /* Fixed height for consistency */
+  object-fit: cover; /* Crop to fill without distortion */
+  border-radius: 8px 8px 0 0;
+  margin-bottom: 15px;
+}
+
+
+.post-preview-category {
+  color: #828000;
+  font-size: 0.9rem;
+  margin-top: 10px;
+}

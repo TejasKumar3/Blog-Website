@@ -1,0 +1,61 @@
+.category-manager h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  background-color: #a3a122;
+}
+
+.add-category-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+  padding: 20px;
+  background-color: #0e7c8a;
+}
+
+.add-category-form input {
+  flex-grow: 1;
+  margin-bottom: 0;
+}
+
+.category-list {
+  list-style: none;
+  padding: 0;
+  background-color: #269f79;
+}
+
+.category-item {
+  padding: 15px;
+  margin-bottom: 10px;
+}
+
+.display-view, .edit-view {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.display-view span {
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.item-actions, .edit-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.edit-view input {
+  flex-grow: 1;
+  margin-bottom: 0;
+}
+
+.btn-delete, .btn-cancel {
+  background-image: none;
+  background-color: var(--danger-color);
+}
+
+.btn-edit, .btn-save {
+  background-image: none;
+  background-color: var(--secondary-color);
+}
